@@ -2958,5 +2958,45 @@
     "categoria": "Ciencia",
     "fuente": "Nature",
     "url": "https://www.nature.com/articles/d41586-026-04046-3"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Millions of new solar system objects to be found and 'filmed in technicolor' -- studies predict",
+    "resumen": "Astronomers have revealed new research showing that millions of new solar system objects are likely to be detected by a brand-new facility, which is expected to come online later this year....",
+    "categoria": "Ciencia",
+    "fuente": "Latest Science News -- ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2025/06/250603213454.htm"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Telehealth can improve care for cats with chronic health issues",
+    "resumen": "Researchers found telehealth visits can improve care for cats with feline arthritis....",
+    "categoria": "Ciencia",
+    "fuente": "Latest Science News -- ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2025/06/250603172914.htm"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Researchers develop innovative model to study sense of smell",
+    "resumen": "Using a newly devised, three-dimensional model to study the regeneration of nerve tissue in the nose, researchers have discovered that one type of stem cell thought to be dormant may play a more signi...",
+    "categoria": "Ciencia",
+    "fuente": "Latest Science News -- ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2025/06/250603172911.htm"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+    "resumen": "<p>Nature, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04164-y\">doi:10.1038/d41586-026-04164-y</a></p>To celebrate the 100th birthday of David Attenborough,...",
+    "categoria": "Ciencia",
+    "fuente": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-04164-y"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+    "resumen": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11216-w\">doi:10.1038/s41586-026-11216-w</a></p>Author Correction: Mitofusin 2 tethers endoplasmic ret...",
+    "categoria": "Ciencia",
+    "fuente": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-11216-w"
   }
 ]
